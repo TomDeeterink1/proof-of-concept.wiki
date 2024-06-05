@@ -18,3 +18,5 @@ Sitemap
 [Link naar sitemap](https://www.figma.com/design/QNY60dn3jZloR18afQbKhM/DEPT-sidemap%2Fwireflow?node-id=0-1&t=cHUbR555b3f7ZdxG-1)
 
 ## Breakdown schets
+
+[Link naar breakdown](https://www.figma.com/design/QNY60dn3jZloR18afQbKhM/DEPT-sidemap%2Fwireflow?node-id=4-14&t=cHUbR555b3f7ZdxG-1)
