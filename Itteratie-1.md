@@ -21,4 +21,6 @@ Sitemap
 
 ## Breakdown schets
 
+<img width="542" alt="Schermafbeelding 2024-06-05 om 11 31 47" src="https://github.com/TomDeeterink1/proof-of-concept/assets/144009665/430f4d23-7833-4c4f-9472-6dc4125ca0ea">
+
 [Link naar breakdown](https://www.figma.com/design/QNY60dn3jZloR18afQbKhM/DEPT-sidemap%2Fwireflow?node-id=4-14&t=cHUbR555b3f7ZdxG-1)
