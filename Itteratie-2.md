@@ -1,5 +1,8 @@
 ## Opzetten van server.js
 
+De eerste versie van mijn server heb ik helemaal zelf geschreven, in de 2de versie heb ik met hulp van gpt een complexer model gemaakt. 
+Wel heb ik hier uitleg bij gevraagd om de code te begrijpen.
+
 ```js
 
 // Importeer het npm pakket express uit de node_modules map
